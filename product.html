@@ -1,0 +1,268 @@
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Product Details | URBAN KICKS</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+
+    <body>
+
+        <header class="header">
+
+            <div class="logo">
+                <a href="index.html">URBAN KICKS</a>
+            </div>
+
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="new.html">New Drops</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-icons">
+
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search sneakers...">
+                    <div class="search-results" id="searchResults"></div>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <a href="login.html" class="cart-icon">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+
+                <a href="cart.html" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </a>
+
+            </div>
+
+        </header>
+
+        <section class="product-page">
+
+            <div class="product-gallery">
+
+                <div class="main-image">
+                    <img id="mainProductImage"
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop"
+                        alt="Sneaker">
+                </div>
+
+                <br>
+
+                <h1 style="text-align: center; font-size: 2rem;">MORE PRODUCTS</h1>
+
+                <div class="thumbnail-container" style="display: flex; justify-content: center;">
+
+                    <img class="thumbnail active-thumb" data-name="Nike Air Max Premium" data-price="7999"
+                        data-description="Experience premium comfort and modern streetwear aesthetics with the Nike Air Max Premium collection. Designed for all-day comfort and bold urban styling."
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop"
+                        alt="">
+
+                    <img class="thumbnail" data-name="Adidas Street Runner" data-price="6499"
+                        data-description="Urban lifestyle sneaker with lightweight comfort and bold styling."
+                        src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=1400&auto=format&fit=crop"
+                        alt="">
+
+                    <img class="thumbnail" data-name="Puma RS-X Modern" data-price="8299"
+                        data-description="Modern sneaker crafted for sports performance and daily fashion."
+                        src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1400&auto=format&fit=crop"
+                        alt="">
+
+                </div>
+
+            </div>
+
+            <div class="product-details">
+
+                <p class="product-brand">NIKE COLLECTION</p>
+
+                <h1>Nike Air Max Premium</h1>
+
+                <div class="product-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+
+                    <span>4.8 (1,248 Reviews)</span>
+
+                </div>
+
+                <div class="price-section">
+                    <h2>₹7,999</h2>
+                    <span>₹10,999</span>
+                </div>
+
+                <p class="product-description">
+                    Experience premium comfort and modern streetwear aesthetics with the Nike Air Max Premium collection.
+                    Designed for all-day comfort and bold urban styling.
+                </p>
+
+                <div class="size-section">
+
+                    <h3>Select Size</h3>
+
+                    <div class="size-buttons">
+                        <button>7</button>
+                        <button>8</button>
+                        <button class="active-size">9</button>
+                        <button>10</button>
+                        <button>11</button>
+                    </div>
+
+                </div>
+
+                <div class="quantity-section">
+
+                    <h3>Quantity</h3>
+
+                    <div class="quantity-box">
+                        <button id="minusBtn">-</button>
+                        <span id="quantityValue">1</span>
+                        <button id="plusBtn">+</button>
+                    </div>
+
+                </div>
+
+                <div class="product-buttons">
+
+                    <button class="add-cart-btn">
+                        Add To Cart
+                    </button>
+
+                    <button class="buy-now-btn">
+                        Buy Now
+                    </button>
+
+                    <button class="wishlist-btn">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="extra-info">
+
+                    <div class="info-box">
+                        <i class="fa-solid fa-truck"></i>
+                        <p>Free Shipping Worldwide</p>
+                    </div>
+
+                    <div class="info-box">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        <p>7 Days Easy Return</p>
+                    </div>
+
+                    <div class="info-box">
+                        <i class="fa-solid fa-shield"></i>
+                        <p>Secure Payments</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="review-section">
+
+            <div class="section-title">
+                <p>CUSTOMER FEEDBACK</p>
+                <h2>Reviews</h2>
+            </div>
+
+            <div class="review-grid">
+
+                <div class="review-card">
+                    <h3>Rahul Sharma</h3>
+                    <p>“Absolutely premium quality sneakers. Very comfortable and stylish.”</p>
+                </div>
+
+                <div class="review-card">
+                    <h3>Arjun Mehta</h3>
+                    <p>“The design is amazing and the fit is perfect. Highly recommended.”</p>
+                </div>
+
+                <div class="review-card">
+                    <h3>Karan Verma</h3>
+                    <p>“Looks even better in real life. Great packaging and delivery.”</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-container">
+
+                <div class="footer-box">
+                    <h3>URBAN KICKS</h3>
+                    <p>Modern streetwear and sneakers designed for the next generation.</p>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="men.html">Men</a>
+                    <a href="women.html">Women</a>
+                    <a href="cart.html">Cart</a>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Product Highlights</h3>
+
+                    <ul>
+                        <a>Sneakers</a>
+                        <a>Streetwear</a>
+                        <a>Running</a>
+                        <a>Life</a>
+                    </ul>
+
+                </div>
+
+                <div class="footer-box">
+
+                    <h3>Follow Us</h3>
+
+                    <div class="social-icons">
+
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+                </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 URBAN KICKS. All Rights Reserved.</p>
+            </div>
+
+        </footer>
+
+        <script src="app2.js">
+        </script>
+
+    </body>
+
+    </html>
